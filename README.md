@@ -19,7 +19,7 @@ Use them freely in your projects, embed in your site, mod page, or documentation
 
 ## 📦 How to Use
 
-### Go to [the web site](https://voxelforge-oss.github.io/voxicons/)
+### Go to [the web site](https://voxicons.github.io/voxicons/)
 
 ### 1. Copy URL
 Simply click the **Copy URL** button next to the badge or icon you want to use.
