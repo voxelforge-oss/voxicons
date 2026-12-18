@@ -9,4 +9,4 @@ You MAY NOT:
 - Sell or sublicense the assets
 - Claim the assets as your own
 
-Attribution to Voxicons (https://github.com/voxel-forge/voxicons) is appreciated but not required.
+Attribution to Voxicons (https://github.com/voxicons) is appreciated but not required.
