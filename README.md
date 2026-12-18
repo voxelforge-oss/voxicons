@@ -17,7 +17,7 @@ Use them freely in your projects, embed in your site, mod page, or documentation
 
 ---
 
-## 📦 How to Use
+## How to Use
 
 ### Go to [the web site](https://voxicons.github.io/voxicons/)
 
@@ -33,7 +33,7 @@ Simply click the **Copy URL** button next to the badge or icon you want to use.
 ![Fabric](![https://voxelforge-oss.github.ioFabric](/voxicons/voxicons/badges/fabric.png))
 ```
 ex. 
-![Fabric](https://voxelforge-oss.github.io/voxicons/voxicons/badges/fabric.png)
+![Fabric](https://voxicons.github.io/voxicons/voxicons/badges/fabric.png)
 
 ### 3. Generate a Badge with a Link
 
@@ -65,7 +65,7 @@ See LICENSE.txt for full details.
 
 ### Links
 
-[Voxicons](https://voxelforge-oss.github.io/voxicons/)
+[Voxicons](https://voxicons.github.io/voxicons/)
 
 --- 
 
